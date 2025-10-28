@@ -1,0 +1,8 @@
+netsh advfirewall firewall add rule name="Veeam RPC 11731" dir=in action=allow protocol=TCP localport=11731
+
+netsh advfirewall firewall set rule group="File and Printer Sharing" new enable=Yes
+
+netsh advfirewall firewall set rule group="Compartilhamento de Arquivos e Impressoras" new enable=Yes
+
+netsh advfirewall firewall add rule name="Enable ADMIN$ share" dir=in action=allow protocol=TCP localport=445
+
